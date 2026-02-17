@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- الصفحة الرئيسية -->
+  <url>
+    <loc>https://asma41.netlify.app/asmaa/index.html</loc>
+    <priority>1.0</priority>
+  </url>
+
+
+  <url>
+    <loc>https://asma41.netlify.app/asmaa/daily/daily.html</loc>
+  </url>
+  <url>
+    <loc>https://asma41.netlify.app/asmaa/hearts/hearts.html</loc>
+  </url>
+  <url>
+    <loc>https://asma41.netlify.app/asmaa/funny/funny.html</loc>
+  </url>
+  <url>
+    <loc>https://asma41.netlify.app/asmaa/mario/mario.html</loc>
+  </url>
+  <url>
+    <loc>https://asma41.netlify.app/asmaa/sounds/</loc>
+  </url>
+
+</urlset>
